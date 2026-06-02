@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café De Lao - ໜ້າຫຼັກ</title>
+    <!-- ດຶງ Font ພາສາລາວເພື່ອຄວາມສວຍງາມ -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;600&display=swap">
+    
+    <style>
+        /* CSS ຝັງໃນຕົວເພື່ອຄວາມຊົວຣ໌ ເປີດຢູ່ໃສກໍຂຶ້ນ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Sans Lao', sans-serif;
+        }
+
+        body {
+            background-color: #faf7f2; /* ສີພື້ນຫຼັງຄຣີມອ່ອນໆ */
+            color: #281c12;
+            line-height: 1.6;
+        }
+
+        /* ແຖບເມນູດ້ານເທິງ (Header Navigation) */
+        header {
+            background-color: #4a3728; /* ສີນ້ຳຕານກາເຟເຂັ້ມ */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 1.6rem;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #d4a373; /* ສີນ້ຳຕານທອງ */
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: 0.3s ease;
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: #d4a373;
+            border-bottom: 2px solid #d4a373;
+            padding-bottom: 4px;
+        }
+
+        /* ສ່ວນສະແດງພາບປ້າຍໂຄສະນາໃຫຍ່ (Hero Section) */
+        .hero { 
+            height: 65vh; 
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=1200') center/cover no-repeat;
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: #ffffff; 
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            color: #f5efe6;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+
+        /* ສ່ວນເນື້ອຫາແນະນຳຮ້ານ (Features Section) */
+        section { 
+            padding: 5rem 5%; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+
+        .section-title { 
+            text-align: center; 
+            margin-bottom: 1.5rem; 
+            color: #4a3728; 
+            font-size: 2.2rem; 
+            font-weight: 600;
+        }
+
+        .section-desc {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem auto;
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .feature-box {
+            background-color: #ffffff;
+            padding: 2.5rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+            border: 1px solid #f0eae1;
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(74, 55, 40, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .feature-box h3 {
+            color: #4a3728;
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        .feature-box p {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        /* ແຖບດ້ານລຸ່ມສຸດ (Footer) */
+        footer { 
+            background-color: #4a3728; 
+            color: #ffffff; 
+            text-align: center; 
+            padding: 2rem; 
+            margin-top: 5rem;
+            font-size: 0.95rem;
+        }
+
+        /* ປັບແຕ່ງໃຫ້ຮອງຮັບໂທລະສັບ */
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; gap: 1rem; text-align: center; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+            .section-title { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ສ່ວນຫົວ ແລະ ເມນູນຳທາງ -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Café De<span>Lao</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">ໜ້າຫຼັກ</a></li>
+                <li><a href="menu.html">ເມນູ</a></li>
+                <li><a href="follow.html">ຕິດຕາມ</a></li>
+                <li><a href="contact.html">ຕິດຕໍ່ເຮົາ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ພາບໂຄສະນາຫຼັກ -->
+    <div class="hero">
+        <h1>ຍິນດີຕ້ອນຮັບສູ່ ຮ້ານກາເຟຂອງເຮົາ</h1>
+        <p>ກິ່ນຫອມທີ່ຄຸ້ນເຄີຍ ລົດຊາດທີ່ເຈົ້າປະທັບໃຈໃນທຸກໆວັນ</p>
+    </div>
+
+    <!-- ສ່ວນແນະນຳຈຸດເດັ່ນຂອງຮ້ານ -->
+    <section>
+        <h2 class="section-title">ເປັນຫຍັງຕ້ອງເລືອກ Café De Lao?</h2>
+        <p class="section-desc">ພວກເຮົາຕັ້ງໃຈມອບສິ່ງທີ່ດີທີ່ສຸດໃຫ້ກັບລູກຄ້າ ເພື່ອໃຫ້ທຸກໆເຊົ້າຂອງທ່ານເປັນເຊົ້າທີ່ສົດໃສ ແລະ ເຕັມไปด้วยພະລັງ.</p>
+        
+        <div class="features-grid">
+            <div class="feature-box">
+                <span class="feature-icon">☕</span>
+                <h3>ເມັດກາເຟຄຸນນະພາບ</h3>
+                <p>ຄັດສັນເມັດກາເຟອາຣາບິກ້າແທ້ ຈາກແຫຼ່ງປູກທຳມະຊາດ ທີ່ຜ່ານການຂົ້ວຢ່າງພິຖີພິຖັນ.</p>
+            </div>
+            
+            <div class="feature-box">
+                <span class="feature-icon">🍰</span>
+                <h3>ເບເກີຣີອົບໃໝ່ທຸກມື້</h3>
+                <p>ຂະໜົມປັງ ແລະ ເຄັກທຸກຊິ້ນ ເຮັດສົດໃໝ່ມື້ຕໍ່ມື້ ຫອມກິ່ນເນີຍແທ້ ບໍ່ມີສານກັນບູດ.</p>
+            </div>
+            
+            <div class="feature-box">
+                <span class="feature-icon">🌿</span>
+                <h3>ບັນຍາກາດຜ່ອນຄາຍ</h3>
+                <p>ຮ້ານຕົກແຕ່ງສະໄຕລ໌ອົບອຸ່ນ ເໝາະສຳລັບການມາລົມວຽກ, ອ່ານໜັງສື ຫຼື ພັກຜ່ອນຢ່ອນໃຈ.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ສ່ວນທ້າຍເວັບ -->
+    <footer>
+        <p>&copy; 2026 Café De Lao. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

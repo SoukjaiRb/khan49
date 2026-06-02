@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ເມນູທັງໝົດ 30 ຢ່າງ - Café De Lao</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;600&display=swap">
+    <style>
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Noto Sans Lao', sans-serif;
+        }
+        body { background-color: #faf7f2; color: #281c12; line-height: 1.6; }
+        
+        header { background-color: #4a3728; position: sticky; top: 0; z-index: 1000; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 5%; max-width: 1200px; margin: 0 auto; }
+        .logo { color: #ffffff; font-size: 1.6rem; font-weight: 600; text-decoration: none; }
+        .logo span { color: #d4a373; }
+        .nav-links { list-style: none; display: flex; gap: 2rem; }
+        .nav-links a { color: #ffffff; text-decoration: none; transition: 0.3s; font-size: 1rem; }
+        .nav-links a:hover, .nav-links a.active { color: #d4a373; }
+
+        section { padding: 4rem 5%; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 3rem; color: #4a3728; font-size: 2.5rem; font-weight: 600; }
+        
+        .cat-title-large {
+            border-left: 6px solid #d4a373;
+            padding-left: 15px;
+            margin: 3rem 0 2rem 0;
+            color: #4a3728;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+        .menu-grid-large {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .menu-item-large {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #f0eae1;
+        }
+
+        .menu-item-large:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(74, 55, 40, 0.15);
+        }
+
+        .menu-img-large {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .menu-info-large {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .menu-info-large h3 {
+            font-size: 1.5rem;
+            color: #4a3728;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+        }
+
+        .taste-badge {
+            display: inline-block;
+            background-color: #f5efe6;
+            color: #5c4432;
+            font-size: 0.85rem;
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            align-self: flex-start;
+            border-left: 3px solid #d4a373;
+        }
+
+        .menu-info-large p {
+            font-size: 1.05rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ສ່ວນຄວບຄຸມລາຄາ ແລະ ປຸ່ມສັ່ງຊື້ */
+        .order-zone {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-top: auto;
+        }
+
+        .price-large {
+            color: #4a3728;
+            font-weight: 600;
+            font-size: 1.3rem;
+            background-color: #f5efe6;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            flex-grow: 1;
+            text-align: center;
+            border: 1px solid #e6dfd5;
+        }
+
+        .btn-order {
+            background-color: #d4a373;
+            color: #ffffff;
+            border: none;
+            padding: 0.7rem 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-order:hover {
+            background-color: #4a3728;
+        }
+
+        footer { background-color: #4a3728; color: #ffffff; text-align: center; padding: 2rem; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Café De<span>Lao</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">ໜ້າຫຼັກ</a></li>
+                <li><a href="menu.html" class="active">ເມນູ</a></li>
+                <li><a href="follow.html">ຕິດຕາມ</a></li>
+                <li><a href="contact.html">ຕິດຕໍ່ເຮົາ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2 class="section-title">ເມນູແນະນຳຂອງເຮົ້າ</h2>
+        
+        <!-- ================= ໝວດໝູ່ 1: ກາເຟ (1-10) ================= -->
+        <h3 class="cat-title-large">1. ເມນູກາເຟ (Coffee)</h3>
+        <div class="menu-grid-large">
+            
+            <!-- 1 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Espresso (ເອສເພຣສໂຊ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມຂຸ້ນ, ຂົມປົນຫວານປາຍ, ຕື່ນເຕັມຕາ</span>
+                        <p>ກາເຟດຳຊັອດເຂັ້ມຂຸ້ນສະກັດສົດໆ ເໝາະສຳລັບຄົນທີ່ມັກລົດຊາດກາເຟແທ້ ບໍ່ມີຄວາມຫວານ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">18,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Espresso')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+           <!-- 2 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80"
+                    class="menu-img-large" alt="Iced Latte">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Iced Latte (ລາເຕ້ເຢັນ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ນຸ້ມນວນ, ຫອມມັນນົມ, ຫວານນ້ອຍ</span>
+                        <p>ກາເຟເອສເພຣສໂຊຜສົມກັບນົມສົດແທ້ 100% ໃຫ້ຄວາມຮູ້ສຶກກົມກ່ອມ ດື່ມງ່າຍ ລົດຊາດນຸ້ມລະມຸນ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">22,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Iced Latte')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+           <!-- 3 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80" class="menu-img-large" alt="Iced Cappuccino">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Iced Cappuccino (ຄາປູຊິໂນ້)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມປານກາງ, ມັນ, ທັອບດ້ວຍຟອງນົມ</span>
+                        <p>ກາເຟທີ່ມີຄວາມເຂັ້ມກວ່າລາເຕ້ ໂດດເດັ່ນດ້ວຍຟອງນົມໜານຸ້ມ ແລະ ຜົງໂກໂກ້ເພີ່ມຄວາມຫອມ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">22,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Iced Cappuccino')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Iced Americano (ອາເມຣິກາໂນ້)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມສະອາດ, ສົດຊື່ນ, ບໍ່ໃສ່ນົມ</span>
+                        <p>ການຜສົມຜסານລະຫວ່າງເອສເພຣສໂຊຊັອດ ແລະ ນ້ຳເຢັນ ເຮັດໃຫ້ໄດ້ກາເຟດຳທີ່ດື່ມແລ້ວໂລ່ງຄໍ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">20,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Iced Americano')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Iced Mocha (ມໍຄ່າເຢັນ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມກາເຟ, ຫວານມັນໂກໂກ້</span>
+                        <p>ເມນູທີ່ລົງຕົວສຳລັບຄົນຮັກທັງກາເຟແລະຊັອກໂກແລັດ ໂດຍການຜສົມຊອດໂກໂກ້ເຂັ້ມຂຸ້ນ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">24,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Iced Mocha')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=80"
+                    class="menu-img-large" alt="Caramel Macchiato">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Caramel Macchiato</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານກົມກ່ອມ, ຫອມກິ່ນຄາຣາເມລ</span>
+                        <p>ກາເຟນົມທີ່ມີຄວາມພິເສດດ້ວຍກິ່ນຫອມຂອງໄຊຣັປວານິລາ ແລະ ລາວດຳດ້ວຍຊອດຄາຣາເມລແທ້.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">26,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Caramel Macchiato')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Dirty Coffee (ເດີ້ຕີ້ ຄັອຟຟີ້)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ອຸ່ນປົນເຢັນ, ເຂັ້ມຂຸ້ນ, ມັນນົມສຸດໆ</span>
+                        <p>ກາເຟເອສເພຣສໂຊຊັອດຮ້ອນໆ ທີ່ເທລົງເທິງນົມສົດແຊ່ເຢັນຈັດ ແຍກຊັ້ນກັນຢ່າງສວຍງາມ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">25,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Dirty Coffee')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Honey Americano</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຂົມອ່ອນໆ, ຫວານຫອມນ້ຳເຜີ້ງແທ້</span>
+                        <p>ອາເມຣິກາໂນ້ທີ່ເພີ່ມຄວາມພິເສດດ້ວຍການໃຊ້ຄວາມຫວານຈາກນ້ຳເຜີ້ງປ່າທຳມະຊາດ ແທນນ້ຳຕານ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">22,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Honey Americano')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Coconut Americano</h3>
+                        <span class="taste-badge">ລົດຊາດ: ສົດຊື່ນ, ຫອມໝາກພ້າວ, ຂົມກຳລັງດີ</span>
+                        <p>ເມນູຍອດຮິດທີ່ຜສົມຜສານລະຫວ່າງນ້ຳໝາກພ້າວອ່ອນບໍລິສຸດ ແລະ ກາເຟດຳຊັອດ ເຂົ້າກັນໄດ້ດີ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">24,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Coconut Americano')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Affogato (ອາໂຟກາໂຕ້)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຂົມເຂັ້ມ ຕັດກັບ ຫວານມັນວານິລາ</span>
+                        <p>ໄອສກຣີມລົດວານິລາພຣີມ່ຽມ 1 ກ້ອນໃຫຍ່ ເສີບພ້ອມກັບເອສເພຣສໂຊຊັອດຮ້ອນໆສຳລັບລາດດ້ານເທິງ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">28,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Affogato')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= ໝວດໝູ່ 2: ເຄື່ອງດື່ມທົ່ວໄປ (11-20) ================= -->
+        <h3 class="cat-title-large">2. ເຄື່ອງດື່ມທົ່ວໄປ (Non-Coffee)</h3>
+        <div class="menu-grid-large">
+            
+            <!-- 11 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&q=80"
+                    class="menu-img-large" alt="Matcha Latte">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Matcha Latte (ຊາຂຽວມັດຈະ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫອມກິ່ນຊາຂຽວແທ້, ມັນນົມ, ຂົມຝາດປາຍ</span>
+                        <p>ຜົງມັດຈະແທ້ 100% ນຳເຂົ້າຈາກຍີ່ປຸ່ນ ຊົງຜສົມກັບນົມສົດ ໃຫ້ລົດຊາດຊາຂຽວທີ່ເຂັ້ມຂຸ້ນ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">25,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Matcha Latte')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 12 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Premium Chocolate</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມຂຸ້ນຫຼາຍ, ຫວານມັນ, ກົມກ່ອມ</span>
+                        <p>ຊັອກໂກແລັດເກຣດພຣີມ່ຽມ ຕົ້ມແລະຊົງຢ່າງພິຖີພિຖັນ ໃຫ້ຄວາມເຂັ້ມຂຸ້ນສະໃຈ ຖືກໃຈສາຍໂກໂກ້.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">24,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Premium Chocolate')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Iced Lemon Tea (ຊາມະນາວ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ປ່ຽງສົ້ມ, ຫວານສົດຊື່ນ, ແກ້ກະຫາຍ</span>
+                        <p>ຊາດຳໃບຊາແທ້ ຕົ້ມສົດໆ ຜສົມກັບນ້ຳມະນາວແທ້ ຄັ້ນສົດ ເພີ່ມຄວາມກະປີ້ກະເປົ່າ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">20,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Iced Lemon Tea')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Thai Milk Tea (ຊານົມເຢັນ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານ, ມັນນົມຂຸ້ນ, ຫອມກິ່ນຊາໄທ</span>
+                        <p>ຊານົມໄທສູດດັ້ງເດີມ ສີສົ້ມສວຍງາມ ລົດຊາດຫວານມັນກົມກ່ອມ ຫອມກິ່ນໃບຊາແທ້ໆ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">20,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Thai Milk Tea')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Strawberry Smoothie</h3>
+                        <span class="taste-badge">ລົດຊາດ: ສົ້ມປົນຫວານ, ເຢັນສະບາຍ, ເນື້ອຮູບນຸ້ມ</span>
+                        <p>ສະຕໍເບີຣີແຊ່ແຂງ ປັ່ນຜສົມກັບໂຢເກິດ ແລະ ນົມສົດ ໃຫ້ລົດຊາດສົດຊື່ນສະໄຕລ໌ຟຣຸດຕີ້.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">25,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Strawberry Smoothie')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Mango Passion Soda</h3>
+                        <span class="taste-badge">ລົດຊາດ: ສົ້ມອົມຫວານ, ຊ້າ, ສົດຊື່ນຫຼາຍ</span>
+                        <p>ໄຊຣັປໝາກມ່ວງຫອມຫວານ ຜສົມກັບນ້ຳໝາກນາວ ແລະ ໂຊດາ ຊ່ວຍເຕີມຄວາມສົດຊື່ນລະຫວ່າງມື້.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">22,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Mango Passion Soda')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 17 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1608651057580-4a50b2fc2281?w=600&q=80"
+                    class="menu-img-large" alt="Hojicha Latte">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Hojicha Latte (ໂຮຈິຊະ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫອມກິ່ນຂົ້ວໄຟ, ມັນນົມ, ກົມກ່ອມ</span>
+                        <p>ຊາຂຽວຄົ້ວໄຟສະໄຕລ໌ຍີ່ປຸ່ນ ໃຫ້ກິ່ນຫອມຄ້າຍຄືກິ່ນຄົ້ວໄມ້ໄຜ່ ຜສົມກັບນົມສົດ ລົດຊາດນຸ້ມນວນ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">25,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Hojicha Latte')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 18 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Taiwanese Bubble Milk Tea</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານມັນ, ມ່ວນກັບການຄ້ຽວໄຂ່ມຸກ</span>
+                        <p>ຊານົມໄຕ້ຫວັນສູດຕົ້ນຕຳຮັບ ເສີບພ້ອມກັບໄຂ່ມຸກໜຶບໜັບ ຕົ້ມໃຫມ່ຮ້ອນໆ ຫວານກຳລັງດີ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">25,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Taiwanese Bubble Milk Tea')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 19 -->
+           <div class="menu-item-large">
+    <img src="kmmm.jpeg" class="menu-img-large" style="object-position: center 30%;" alt="Pink Milk">
+    <div class="menu-info-large">
+        <div>
+            <h3>Pink Milk (ນົມຊົມພູ)</h3>
+            <span class="taste-badge">ລົດຊາດ: ຫວານຫອມ, ມັນນົມສົດ, ແຍກຊັ້ນສວຍງາມ</span>
+            <p>ນົມສົດແທ້ຊັ້ນເທິງລົດນຸ້ມລະມຸນ ຕັດກັບຄວາມຫວານຫອມສີຊົມພູດ້ານລຸ່ມ ເເສີບພ້ອມນ້ຳກ້ອນຫຼອດຍິບຍ່ອຍ.</p>
+        </div>
+        <div class="order-zone">
+            <span class="price-large">18,000 ກີບ</span>
+            <button class="btn-order" onclick="orderItem('Pink Milk')">🛒 ສັ່ງເລີຍ</button>
+        </div>
+    </div>
+</div>
+            <!-- 20 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Blueberry Italian Soda</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານອົມສົ້ມ, ຊ້າຊ່ານ, ສົດຊື່ນ</span>
+                        <p>ໂຊດາເຢັນໆ ຜສົມກັບໄຊຣັປບລູເບີຣີເຂັ້ມຂຸ້ນ ຕັດລົດຊາດດ້ວຍໝາກນາວ ເໝາະກັບມື້ອາກາດຮ້ອນ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">20,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Blueberry Italian Soda')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= ໝວດໝູ່ 3: ເບເກີຣີ (21-30) ================= -->
+        <h3 class="cat-title-large">3. ເບເກີຣີ & ຂອງຫວານ (Bakery & Desserts)</h3>
+        <div class="menu-grid-large">
+            
+            <!-- 21 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Butter Croissant</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫອມເນີຍແທ້, ຜິວນອກກອບ, ດ້ານໃນນຸ້ມ</span>
+                        <p>ຄຣົວຊັງສູດຝຣັ່ງເສດ ອົບໃໝ່ຮ້ອນໆຈາກເຕົາທຸກມື້ ໄດ້ກິ່ນເນີຍແທ້ຟຸ້ງກະຈາຍ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">22,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Butter Croissant')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 22 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Chocolate Fudge Cake</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານເຂັ້ມຂຸ້ນ, ເນື້ອເຄັກນຸ້ມສຳຜັດລະມຸນ</span>
+                        <p>ເຄັກຊັອກໂກແລັດໜ້ານິ້ມ ທີ່ເນັ້ນຄວາມເຂັ້ມຂຸ້ນຂອງໂກໂກ້ ບໍ່ຫວານແຫຼມເກີນໄປ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">28,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Chocolate Fudge Cake')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+          <!-- 23 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=600&q=80" class="menu-img-large" alt="Honey Toast">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Honey Toast (ຮັນນີ່ໂທດສ໌)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານສຳຜັດນ້ຳເຜີ້ງ, ມັນເນີຍ</span>
+                        <p>ຂະໜົມປັງກ້ອນໃຫຍ່ອົບເນີຍຈົນກອບນອກນຸ້ມໃນ ເສີບພ້ອມກັບໄອສກຣີມວານິລາ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">35,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Honey Toast')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 24 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1508737027454-e6454ef45afd?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>New York Cheesecake</h3>
+                        <span class="taste-badge">ລົດຊາດ: ສົ້ມມັນ, ຫອມເນີຍແຂງເຂັ້ມຂຸ້ນ</span>
+                        <p>ຊີສເຄັກເນື້ອແໜ້ນນຸ້ມສະໄຕລ໌ນິວຢອກ ຕັດລົດຊາດດ້ວຍຖານບິສກິດກອບໆດ້ານລຸ່ມ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">32,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('New York Cheesecake')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 25 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Glazed Donuts (ໂດນັດເຄືອບນ້ຳຕານ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານ, ເນື້ອແປ້ງນຸ້ມຟູ</span>
+                        <p>ໂດນັດທອດສົດໃໝ່ ເຄືອບດ້ວຍນ້ຳຕານບາງໆ ໃຫ້ຄວາມຫວານກຳລັງດີ ເຂົ້າກັນໄດ້ດີກັບອາມີຣິກາໂນ້.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">15,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Glazed Donuts')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 26 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80"
+                    class="menu-img-large" alt="Strawberry Cake">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Strawberry Shortcake</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫວານອ່ອນໆ, ສົ້ມສະຕໍເບີຣີ, ຄຣີມສະອາດ</span>
+                        <p>ເຄັກເນື້ອສະປອນຈ໌ນຸ້ມເບົາ ສະຫຼັບຊັ້ນດ້ວຍຄຣີມສົດແທ້ ແລະ ສະຕໍເບີຣີສົດລົດສົ້ມຫວານ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">30,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Strawberry Shortcake')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+           <!-- 27 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+                    class="menu-img-large" alt="Brownie">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Chocolate Brownie</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເຂັ້ມຂຸ້ນຊັອກໂກແລັດ, ໜຶບໜັບ</span>
+                        <p>ບຣາວນີ່ເນື້ອຟັດຈ໌ໜຶບໜັບ ເຂັ້ມຂຸ້ນດ້ວຍຊັອກໂກແລັດແທ້ນຳເຂົ້າ ເເສີບແບບອຸ່ນໆ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">20,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Chocolate Brownie')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 28 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=600&q=80"
+                    class="menu-img-large" alt="Muffin">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Blueberry Muffin</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເນື້ອນຸ້ມແໜ້ນ, ສົ້ມບລູເບີຣີກະຈາຍ</span>
+                        <p>ມັຟຟິນເນື້ອນຸ້ມ ກິ່ນຫອມອົບອຸ່ນ ສອດໄສ້ດ້ວຍເນື້ອຜົນບລູເບີຣີແທ້ທຸກໆຄຳ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">18,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Blueberry Muffin')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+            <!-- 29 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Banoffee Pie (ບານັອບຟີ່ ພາຍ)</h3>
+                        <span class="taste-badge">ລົດຊາດ: ຫອມກ້ວຍຫອມ, ຄາຣາເມລ ແລະ ໂກໂກ້</span>
+                        <p>ຖານບິສກິດກອບ ຕາມດ້ວຍຊັ້ນຄາຣາເມລ, ກ້ວຍຫອມສົດ ແລະ ທັອບດ້ວຍວິບຄຣີມຟູໆ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">28,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Banoffee Pie')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 30 -->
+            <div class="menu-item-large">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" class="menu-img-large">
+                <div class="menu-info-large">
+                    <div>
+                        <h3>Blueberry Muffin</h3>
+                        <span class="taste-badge">ລົດຊາດ: ເນື້ອນຸ້ມແໜ້ນ, ສົ້ມບລູເບີຣີກະຈາຍ</span>
+                        <p>ມັຟຟິນເນື້ອນຸ້ມ ກິ່ນຫອມອົບອຸ່ນ ສອດໄສ້ດ້ວຍເນື້ອຜົນບລູເບີຣີແທ້ທຸກໆຄຳ.</p>
+                    </div>
+                    <div class="order-zone">
+                        <span class="price-large">18,000 ກີບ</span>
+                        <button class="btn-order" onclick="orderItem('Blueberry Muffin')">🛒 ສັ່ງເລີຍ</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 Café De Lao. All Rights Reserved.</p></footer>
+
+    <!-- ລະບົບ JavaScript ສຳລັບຈັດການການກົດສັ່ງອໍເດີ -->
+    <script>
+        function orderItem(itemName) {
+            alert("🎉 ລະບົບໄດ້ຮັບອໍເດີ: '" + itemName + "' ຂອງທ່ານຮຽບຮ້ອຍແລ້ວ! ຂອບໃຈທີ່ໃຊ້ບໍລິການ.");
+        }
+    </script>
+</body>
+</html>
